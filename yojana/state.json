@@ -1,0 +1,33 @@
+{
+ "hashes": {
+  "pmfby": "e3b0c44298fc1c14",
+  "solar-pump": "e3b0c44298fc1c14",
+  "ikhedut": "e3b0c44298fc1c14",
+  "crop-insurance": "e3b0c44298fc1c14|e3b0c44298fc1c14",
+  "drip": "5c49d051a432d131|a21147d3c207ac9e",
+  "tractor": "e3b0c44298fc1c14"
+ },
+ "fails": {
+  "pm-kisan": 31,
+  "kcc": 31
+ },
+ "alerts": {
+  "drip": {
+   "kind": "changed",
+   "since": "2026-12-04",
+   "dates": [],
+   "urls": [
+    "https://khedut.ggrc.co.in",
+    "https://ggrc.co.in/webui/Content.aspx?PageId=33"
+   ]
+  }
+ },
+ "helpfails": {
+  "https://pmkisan.gov.in/": 30,
+  "https://pmkisan.gov.in/BeneficiaryStatus_New.aspx": 30,
+  "https://pmkisan.gov.in/FarmerStatus.aspx": 30,
+  "https://pmkisan.gov.in/KnowAboutEKYC.aspx": 30,
+  "https://pmkisan.gov.in/MobileUpdation_Pub.aspx": 30,
+  "https://pmkisan.gov.in/Rpt_BeneficiaryStatus_pub.aspx": 30
+ }
+}
